@@ -82,23 +82,23 @@ function Scene({ kind }) {
 
 const chapters = [
   {
-    number: "I", eyebrow: "THE NIGHT OF THE FALLING STAR", title: "A stranger in the sand",
-    copy: "The night the river ran dark as ink, a blue-white star slipped from the heavens and settled beyond the village. Nalia, a young stone-carver, followed its glow across the dunes—and found a traveler who spoke in constellations.",
+    number: "I", eyebrow: "CHAPTER ONE · THE FIRST SIGN", title: "A stranger beneath the stars",
+    copy: "The night the river ran dark as ink, a blue-white star slipped beyond the edge of the heavens. Nalia, a young stone-carver, crossed the sleeping dunes to find a traveler from worlds away—and discovered that wonder can speak in the smallest gesture.",
     note: "On the edge of the western desert", scene: "arrival",
   },
   {
-    number: "II", eyebrow: "AN UNLIKELY FRIENDSHIP", title: "Two hands, one language",
-    copy: "The visitor called himself Aru. He had crossed the dark between worlds, but he knew loneliness as well as anyone. Nalia offered him water; Aru answered by mending her father’s broken bronze compass. Soon, gestures became laughter, and strangers became friends.",
+    number: "II", eyebrow: "CHAPTER TWO · AN UNLIKELY FRIENDSHIP", title: "Two hands, one language",
+    copy: "The visitor called himself Aru. He had crossed the dark between worlds, yet he understood loneliness as deeply as any soul beneath the Nile. A cup of water became a shared meal, a repaired compass became trust, and strangers became companions.",
     note: "A friendship written in starlight", scene: "meeting",
   },
   {
-    number: "III", eyebrow: "A GIFT, NOT A COMMAND", title: "The secret of the steady stone",
-    copy: "Nalia’s people dreamed of a monument that could greet the morning sun. Aru shared no finished wonder—only ideas: a clever counterweight, a smoother path, a tool that made heavy stone easier to guide. The hands, the craft, and the vision were always theirs.",
+    number: "III", eyebrow: "CHAPTER THREE · THE STAR-BORN LESSON", title: "A gift shaped by many hands",
+    copy: "Nalia’s village dreamed of a monument that could greet the morning sun. Aru offered no finished wonder—only a counterweight, a smoother path, and the patient principle of shared knowledge. The vision, courage, and skilled hands remained entirely their own.",
     note: "Knowledge shared; a human dream made real", scene: "blueprint",
   },
   {
-    number: "IV", eyebrow: "BUILT TO MEET THE SUN", title: "A promise in the desert",
-    copy: "Season after season, neighbors worked side by side. They shaped every block, learned every lesson, and raised a pyramid toward the stars. When its peak caught the dawn, Aru’s ship glimmered overhead. Their farewell was not an ending—it was a promise to look up.",
+    number: "IV", eyebrow: "CHAPTER FOUR · BUILT FOR THE DAWN", title: "A promise written in stone",
+    copy: "Season by season, neighbors worked beside the river and beneath the sun. Stone became shelter, shelter became memory, and the growing monument rose toward the stars. At the final sunrise, Aru’s farewell became a promise: to keep looking up.",
     note: "The first sunrise over a story passed down", scene: "dawn",
   },
 ];
@@ -113,6 +113,7 @@ function Chapter({ chapter, index }) {
         <p className="eyebrow">{chapter.eyebrow}</p>
         <h2>{chapter.title}</h2>
         <p className="story-copy">{chapter.copy}</p>
+        <div className="chapter-glyphs" aria-hidden="true"><span>𓂀</span><span>𓆣</span><span>𓇯</span><span>𓋹</span><span>𓍿</span></div>
         <span className="chapter-rule"><i /></span>
       </div>
     </section>
